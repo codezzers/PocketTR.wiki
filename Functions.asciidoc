@@ -1,3 +1,4 @@
+Left Hand Functions
 ```php
 $player->getLeftInventory() //get left item inventory
 $player->getLeftInventory()->setItemInLeftHand() // set item in left hand
