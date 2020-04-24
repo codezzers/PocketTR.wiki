@@ -1,6 +1,6 @@
 Welcome to the PocketTR wiki!
 
-# Completed
+# Completed Features
 ✓ Folder Plugin Loader<br>
 ✓ Swim problem solved<br>
 ✓ All block names set Turkish language<br>
