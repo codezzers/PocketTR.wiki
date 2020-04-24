@@ -4,3 +4,7 @@ $player->getLeftInventory() //get left item inventory
 $player->getLeftInventory()->setItemInLeftHand() // set item in left hand
 $player->getLeftInventory()->getItemInLeftHand() // get item in left hand
 ```
+getFaceName function for PlayerInteractEvent
+```php
+$event->getFaceName(1); // string(2)"Up"
+```
